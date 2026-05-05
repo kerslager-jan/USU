@@ -1,0 +1,4 @@
+source venv/bin/activate
+- aktivuje venv pro python a pip v terminalu
+deactivate
+- deaktivuje venv
